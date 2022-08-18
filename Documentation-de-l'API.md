@@ -184,7 +184,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 ## Modèles
 ​
 ### Champs communs
-​
 | Attributs | Éditable | Commentaire |
 | --------- | -------- | ----------- |
 | _id      | ❌ | Identifiant unique de l'objet |
@@ -192,7 +191,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 | _updated | ❌ | Date de mise à jour de l'objet |
 ​
 ### Base locale
-​
 | Attributs | Éditable | Commentaire |
 | --------- | -------- | ----------- |
 | nom      | ✅ | Nom de la Base Adresse Locale |
@@ -202,7 +200,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 | status  | ✅ | Statut indiquant l’état de la base locale (`demo`, `draft`, `ready-to-publish`, `published`) |
 ​
 ### Voie
-​
 | Attributs | Éditable | Commentaire
 | --------- | -------- | -----------
 | nom       | ✅       | Nom de la voie |
@@ -215,7 +212,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 | _bal | ❌ | Référence |
 ​
 ### Toponyme
-​
 | Attributs   | Éditable | Commentaire
 | ---------   | -------- | -----------
 | nom | ✅ | Nom du toponyme |
@@ -226,7 +222,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 | _bal | ❌ | Référence |
 ​
 ### Numéro
-​
 | Attributs | Éditable | Commentaire
 | --------- | -------- | -----------
 | commune   | ❌       | Référence |
@@ -241,7 +236,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 | _bal | ❌ | Référence |
 ​
 ### Position
-​
 | Attributs   | Éditable | Commentaire
 | ---------   | -------- | -----------
 | point | ✅       | Point GeoJSON |
