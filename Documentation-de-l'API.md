@@ -46,7 +46,13 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 
 ### `/bases-locales/search`
 
-- `GET` : Retourner les bases locales associées à une adresse électronique et un code commune.
+- `GET` : Retourner les bases locales associées correspondant aux critères de recherche.
+
+> Filtres possibles :
+> - `deleted` : Valeur 0 ou 1. Si 1 seule les bases locales supprimées sont renvoyées. Si 0 seules les bases locales non supprimées sont renvoyées.
+>  - `email` : Recherche de l'email fourni dans les listes des emails de la base locale
+>  - `commune` : Recherche les bases locales ayant le code commune demandé
+>  - `status` : Recherche les bases locales ayant le statut demandé
 
 ### `/base-locale/recovery`
 
