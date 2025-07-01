@@ -1,10 +1,6 @@
-## Objectif
-
-Cette API a pour vocation de permettre la **gestion de bases d'adresses à l'échelon local** à travers l'outil [Mes Adresses](https://github.com/BaseAdresseNationale/mes-adresses), habituellement au niveau commune ou intercommunalité.
-
 ## Fonctionnement général
 
-Tout d’abord, l'utilisateur crée une **Base Adresse Locale Communale (BALC)**. La commune est désormais obligatoire à la création.
+Tout d’abord, l'utilisateur crée une **Base Adresse Locale (BAL)**. La commune est désormais obligatoire à la création.
 
 La BALC est un fichier contenant toutes les adresses d'une unique commune, structuré au format Base Adresse Locale (BAL) (1.2 ou 1.3). **Ce fichier peut aussi être importé**.
 
