@@ -2,7 +2,7 @@
 
 Tout d’abord, l'utilisateur crée une **Base Adresse Locale (BAL)**. La commune est désormais obligatoire à la création.
 
-La BALC est un fichier contenant toutes les adresses d'une unique commune, structuré au format Base Adresse Locale (BAL) (1.2 ou 1.3). **Ce fichier peut aussi être importé**.
+La BAL est un fichier contenant toutes les adresses d'une unique commune, structuré au format Base Adresse Locale (BAL) (1.4). **Ce fichier peut aussi être importé**.
 
 Ensuite, il peut gérer les voies (et toponymes), les numéros et les positions associées.
 
@@ -15,7 +15,7 @@ Ensuite, il peut gérer les voies (et toponymes), les numéros et les positions 
 - Un numéro peut avoir plusieurs positions.
 - Une position est associée à un seul numéro ou à une seule voie (dans le cas d'une voie-toponyme).
 - Une parcelle est associée à une ou plusieurs adresses. 
-- Une base locale peut être publiée, ou exportée au format BAL/AITF 1.3.
+- Une base locale peut être publiée, ou exportée au format BAL/AITF 1.4.
 
 ## Contrôle d'accès
 
@@ -27,7 +27,7 @@ Si le jeton est perdu, un nouveau peut être **envoyé par email** sous réserve
 
 Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 >Exemple : 
->`Authorization: Token f66gdjfehfv66DBD`
+>`Authorization: Bearer f66gdjfehfv66DBD`
 
 ## Points d'accès
 
