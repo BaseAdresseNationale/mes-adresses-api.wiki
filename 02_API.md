@@ -30,3 +30,5 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 # Points d'accès
 
 https://api-bal.adresse.data.gouv.fr/api
+
+> Les routes protégées sont marquées d'un petit cadena sur le swagger
