@@ -1,0 +1,5 @@
+- Detecte Outdated (30s) détecte toutes les `bases_locales` qui ont été modifié depuis leurs dernière publication et passe `sync.status` a outdated
+- Detecte Conflict (30s) détecte si une `bases_locales` a été publié par une autre source sur l'api-depot et passe le status a `replaced` et le sync.status a conflict
+- Sync Outdated (5min) publie sur l'api-depot toutes les `bases_locales` qui ont le `status.sync` a `outdated` depuis plus de 2h
+- Remove Soft Delete BAL (1j) supprime les `bases_locales` qui sont archivé depuis un an ou plus
+- Remove Demo BAL (1j) supprime les `bases_locales` de demo qui ont un mois ou plus
