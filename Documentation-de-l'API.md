@@ -31,4 +31,4 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 
 ## Points d'accès
 
-[Swagger](https://api-bal.adresse.data.gouv.fr/api)
+https://api-bal.adresse.data.gouv.fr/api
