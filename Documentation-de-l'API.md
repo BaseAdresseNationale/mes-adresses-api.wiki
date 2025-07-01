@@ -1,12 +1,10 @@
-## Fonctionnement général
-
 Tout d’abord, l'utilisateur crée une **Base Adresse Locale (BAL)**. La commune est désormais obligatoire à la création.
 
 La BAL est un fichier contenant toutes les adresses d'une unique commune, structuré au format Base Adresse Locale (BAL) (1.4). **Ce fichier peut aussi être importé**.
 
 Ensuite, il peut gérer les voies (et toponymes), les numéros et les positions associées.
 
-### Règles de relations
+# Règles de relations
 - Une base locale ne peut avoir qu'une seule commune
 - Une commune a plusieurs voies
 - Une voie est associée à une seule commune.
@@ -17,7 +15,7 @@ Ensuite, il peut gérer les voies (et toponymes), les numéros et les positions 
 - Une parcelle est associée à une ou plusieurs adresses. 
 - Une base locale peut être publiée, ou exportée au format BAL/AITF 1.4.
 
-## Contrôle d'accès
+# Contrôle d'accès
 
 Le créateur d'une base locale devient l'**administrateur** de cette base. Un **jeton de sécurité** lui est alors fourni.
 
@@ -29,6 +27,6 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 >Exemple : 
 >`Authorization: Bearer f66gdjfehfv66DBD`
 
-## Points d'accès
+# Points d'accès
 
 https://api-bal.adresse.data.gouv.fr/api
