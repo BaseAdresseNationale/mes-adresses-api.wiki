@@ -2,11 +2,11 @@
 
 La Base de donnée est PostgresSQL
 
-Elle utilise les extension:
+Elle utilise les extensions:
 - `CREATE EXTENSION IF NOT EXISTS postgis;`
 - `CREATE EXTENSION IF NOT EXISTS "uuid-ossp";`
 
-> Le ids PRIMARY KEY des tables sont des ObjectId mongoDB, stocker sous forme de varchar(24)
+Les ids PRIMARY KEY des tables sont des [ObjectId MongoDB](https://www.mongodb.com/docs/manual/reference/method/ObjectId/), stocker sous forme de varchar(24). Cela est du a la rétro-compatibilité avec le legacy qui utilisait une base de donnée MongoDB
 
 # Schema DB
 
